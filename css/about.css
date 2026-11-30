@@ -131,16 +131,39 @@
 }
 
 .info-row .icon {
-    font-size: 1.05rem;
     width: 36px;
     height: 36px;
     border-radius: 10px;
     background: var(--accent-cyan-soft);
-    border: 1px solid rgba(56, 189, 248, 0.28);
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    color: var(--accent-cyan);
     display: flex;
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
+}
+
+.info-row .icon svg {
+    width: 17px;
+    height: 17px;
+}
+
+.info-row:nth-child(2) .icon {
+    background: var(--accent-emerald-soft);
+    border-color: rgba(52, 211, 153, 0.32);
+    color: var(--accent-emerald);
+}
+
+.info-row:nth-child(3) .icon {
+    background: var(--accent-indigo-soft);
+    border-color: rgba(167, 139, 250, 0.32);
+    color: var(--accent-violet);
+}
+
+.info-row:nth-child(4) .icon {
+    background: var(--accent-amber-soft);
+    border-color: rgba(251, 191, 36, 0.32);
+    color: var(--accent-amber);
 }
 
 .info-row label {
@@ -281,24 +304,53 @@
     color: var(--accent-cyan);
 }
 
-/* Experience & Education List */
+/* Experience & Education Timeline */
 .experience-list,
 .education-list {
     display: flex;
     flex-direction: column;
-    gap: 18px;
+    gap: 20px;
+    position: relative;
+    padding-left: 26px;
+    border-left: 2px solid rgba(56, 189, 248, 0.26);
+    margin-left: 8px;
 }
 
 .experience-item,
 .education-item {
     background: var(--bg-glass);
-    backdrop-filter: blur(18px);
-    -webkit-backdrop-filter: blur(18px);
+    backdrop-filter: blur(20px) saturate(160%);
+    -webkit-backdrop-filter: blur(20px) saturate(160%);
     border: 1px solid var(--border-glass);
+    border-top-color: var(--border-glass-top);
     border-radius: var(--radius-md);
     padding: 24px;
     box-shadow: var(--shadow-glass);
     transition: var(--transition);
+    position: relative;
+}
+
+.experience-item::before,
+.education-item::before {
+    content: "";
+    position: absolute;
+    left: -34px;
+    top: 28px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--accent-cyan);
+    border: 3px solid #060913;
+    box-shadow: 0 0 14px rgba(56, 189, 248, 0.75);
+}
+
+.education-list {
+    border-left-color: rgba(167, 139, 250, 0.28);
+}
+
+.education-item::before {
+    background: var(--accent-violet);
+    box-shadow: 0 0 14px rgba(167, 139, 250, 0.75);
 }
 
 .experience-item:hover,
@@ -399,7 +451,25 @@
     margin-bottom: 14px;
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 10px;
+}
+
+.skill-icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    background: var(--accent-cyan-soft);
+    border: 1px solid rgba(56, 189, 248, 0.32);
+    color: var(--accent-cyan);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.skill-icon svg {
+    width: 16px;
+    height: 16px;
 }
 
 .skill-pills {

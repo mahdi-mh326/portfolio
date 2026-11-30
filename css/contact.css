@@ -106,11 +106,18 @@
 .cp-meta span {
     font-family: var(--font-mono);
     font-size: 0.78rem;
-    color: var(--text-muted);
+    color: var(--text-secondary);
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 6px;
+    gap: 8px;
+}
+
+.cp-meta span svg {
+    width: 15px;
+    height: 15px;
+    color: var(--accent-cyan);
+    flex-shrink: 0;
 }
 
 /* ===== RIGHT: CONTACT LINKS & FORM ===== */
@@ -184,6 +191,24 @@
 .clink-icon svg {
     width: 20px;
     height: 20px;
+}
+
+.clink:nth-child(2) .clink-icon {
+    background: var(--accent-emerald-soft);
+    border-color: rgba(52, 211, 153, 0.35);
+    color: var(--accent-emerald);
+}
+
+.clink:nth-child(3) .clink-icon {
+    background: var(--accent-indigo-soft);
+    border-color: rgba(129, 140, 248, 0.35);
+    color: var(--accent-indigo);
+}
+
+.clink:nth-child(4) .clink-icon {
+    background: var(--accent-amber-soft);
+    border-color: rgba(251, 191, 36, 0.35);
+    color: var(--accent-amber);
 }
 
 .clink:hover .clink-icon {
@@ -269,6 +294,18 @@
     display: flex;
     flex-direction: column;
     gap: 16px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+@media (max-width: 600px) {
+    .form-row {
+        grid-template-columns: 1fr;
+    }
 }
 
 .form-group {

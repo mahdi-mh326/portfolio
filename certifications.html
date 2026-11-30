@@ -9,16 +9,16 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- CSS -->
-    <link rel="stylesheet" href="css/style.css?v=20261130">
-    <link rel="stylesheet" href="css/certifications.css?v=20261130">
+    <link rel="stylesheet" href="css/style.css?v=20261130b">
+    <link rel="stylesheet" href="css/certifications.css?v=20261130b">
 </head>
 <body>
 
-<!-- ===== FLOATING PILL DOCK NAVBAR ===== -->
-<header>
+<!-- ===== FLOATING GLASS NAVBAR ===== -->
+<header id="siteHeader">
     <nav class="navbar">
         <div class="logo" id="logoBtn" title="Click to view full photo">
             <div class="logo-avatar-wrap">
@@ -42,6 +42,7 @@
         </ul>
 
         <div class="nav-actions">
+            <a href="contact.html" class="nav-cta">Hire Me &rarr;</a>
             <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle mobile menu">
                 <span></span>
                 <span></span>
@@ -65,9 +66,9 @@
 <!-- ===== CERTIFICATIONS GRID ===== -->
 <section class="certifications-section">
     <div class="cert-container">
-        
+
         <!-- Certificate 1: Basics of Python -->
-        <div class="cert-card">
+        <div class="cert-card glass-spotlight">
             <div class="cert-image">
                 <img src="images/certifications/1.png" alt="Basics of Python" loading="lazy">
                 <div class="cert-overlay">
@@ -79,14 +80,14 @@
                 <h3>Basics of Python</h3>
                 <p class="cert-issuer">UniAthena (Cambridge International Qualifications, UK)</p>
                 <div class="cert-meta">
-                    <span class="cert-date">📅 2026</span>
+                    <span class="cert-date">Issued 2026</span>
                     <button class="btn btn-sm secondary" onclick="openCertModal(0)">Inspect &rarr;</button>
                 </div>
             </div>
         </div>
 
-        <!-- Certificate 2: AI-Powered Communication / Basics of AI -->
-        <div class="cert-card">
+        <!-- Certificate 2: Basics of AI -->
+        <div class="cert-card glass-spotlight">
             <div class="cert-image">
                 <img src="images/certifications/2.png" alt="Basics of Artificial Intelligence" loading="lazy">
                 <div class="cert-overlay">
@@ -98,14 +99,14 @@
                 <h3>Basics of Artificial Intelligence</h3>
                 <p class="cert-issuer">UniAthena (Cambridge International Qualifications, UK)</p>
                 <div class="cert-meta">
-                    <span class="cert-date">📅 2026</span>
+                    <span class="cert-date">Issued 2026</span>
                     <button class="btn btn-sm secondary" onclick="openCertModal(1)">Inspect &rarr;</button>
                 </div>
             </div>
         </div>
 
         <!-- Certificate 3: Basics of Data Science -->
-        <div class="cert-card">
+        <div class="cert-card glass-spotlight">
             <div class="cert-image">
                 <img src="images/certifications/3.png" alt="Basics of Data Science" loading="lazy">
                 <div class="cert-overlay">
@@ -117,14 +118,14 @@
                 <h3>Basics of Data Science</h3>
                 <p class="cert-issuer">UniAthena (Cambridge International Qualifications, UK)</p>
                 <div class="cert-meta">
-                    <span class="cert-date">📅 2026</span>
+                    <span class="cert-date">Issued 2026</span>
                     <button class="btn btn-sm secondary" onclick="openCertModal(2)">Inspect &rarr;</button>
                 </div>
             </div>
         </div>
 
         <!-- Certificate 4: Cyber Hygiene Training -->
-        <div class="cert-card">
+        <div class="cert-card glass-spotlight">
             <div class="cert-image">
                 <img src="images/certifications/4.png" alt="Cyber Hygiene Training" loading="lazy">
                 <div class="cert-overlay">
@@ -136,14 +137,14 @@
                 <h3>Cyber Hygiene Training</h3>
                 <p class="cert-issuer">The Asia Foundation &amp; Sajida Foundation</p>
                 <div class="cert-meta">
-                    <span class="cert-date">📅 2026</span>
+                    <span class="cert-date">Issued 2026</span>
                     <button class="btn btn-sm secondary" onclick="openCertModal(3)">Inspect &rarr;</button>
                 </div>
             </div>
         </div>
 
         <!-- Certificate 5: Introduction to 2D Animation -->
-        <div class="cert-card">
+        <div class="cert-card glass-spotlight">
             <div class="cert-image">
                 <img src="images/certifications/5.jpg" alt="Introduction to 2D Animation" loading="lazy">
                 <div class="cert-overlay">
@@ -155,14 +156,14 @@
                 <h3>Introduction to 2D Animation</h3>
                 <p class="cert-issuer">Grameenphone Academy</p>
                 <div class="cert-meta">
-                    <span class="cert-date">📅 2025</span>
+                    <span class="cert-date">Issued 2025</span>
                     <button class="btn btn-sm secondary" onclick="openCertModal(4)">Inspect &rarr;</button>
                 </div>
             </div>
         </div>
 
         <!-- Certificate 6: Driver’s Drowsiness Detector -->
-        <div class="cert-card">
+        <div class="cert-card glass-spotlight">
             <div class="cert-image">
                 <img src="images/certifications/6.jpg" alt="Driver’s Drowsiness Detector" loading="lazy">
                 <div class="cert-overlay">
@@ -174,14 +175,14 @@
                 <h3>Driver’s Drowsiness Detector</h3>
                 <p class="cert-issuer">IUBAT IGNITRON 25.1 Project Showcasing</p>
                 <div class="cert-meta">
-                    <span class="cert-date">📅 2025</span>
+                    <span class="cert-date">Issued 2025</span>
                     <button class="btn btn-sm secondary" onclick="openCertModal(5)">Inspect &rarr;</button>
                 </div>
             </div>
         </div>
 
         <!-- Certificate 7: Critical Infrastructure Protection (ICIP) -->
-        <div class="cert-card">
+        <div class="cert-card glass-spotlight">
             <div class="cert-image">
                 <img src="images/certifications/7.png" alt="Critical Infrastructure Protection (ICIP)" loading="lazy">
                 <div class="cert-overlay">
@@ -193,16 +194,18 @@
                 <h3>Critical Infrastructure Protection (ICIP)</h3>
                 <p class="cert-issuer">OPSWAT Academy</p>
                 <div class="cert-meta">
-                    <span class="cert-date">📅 Verified</span>
+                    <span class="cert-date">Credential ID</span>
                     <button class="btn btn-sm secondary" onclick="openCertModal(6)">Inspect &rarr;</button>
                 </div>
             </div>
         </div>
 
         <!-- Certificate 8: AI-Powered Communication -->
-        <div class="cert-card">
+        <div class="cert-card glass-spotlight">
             <div class="cert-image cert-placeholder">
-                <span class="cert-placeholder-icon">⚡</span>
+                <span class="cert-placeholder-icon">
+                    <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="color: var(--accent-cyan);"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                </span>
                 <span class="cert-placeholder-label">GP ACADEMY</span>
             </div>
             <div class="cert-info">
@@ -210,7 +213,7 @@
                 <h3>AI-Powered Communication</h3>
                 <p class="cert-issuer">Grameenphone Academy</p>
                 <div class="cert-meta">
-                    <span class="cert-date">📅 2026</span>
+                    <span class="cert-date">Issued 2026</span>
                     <span class="cert-verified-text">Verified</span>
                 </div>
             </div>
@@ -236,8 +239,8 @@
     <img id="modalCertImage" src="" alt="Certificate Lightbox">
 </div>
 
-<script src="js/main.js"></script>
-<script src="js/certifications.js"></script>
+<script src="js/main.js?v=20261130b"></script>
+<script src="js/certifications.js?v=20261130b"></script>
 
 </body>
 </html>

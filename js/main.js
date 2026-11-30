@@ -1,3 +1,22 @@
+// ===== STICKY NAVBAR SCROLL STATE =====
+const siteHeader = document.getElementById('siteHeader') || document.querySelector('header');
+if (siteHeader) {
+    const updateHeaderScroll = () => {
+        siteHeader.classList.toggle('scrolled', window.scrollY > 18);
+    };
+    window.addEventListener('scroll', updateHeaderScroll, { passive: true });
+    updateHeaderScroll();
+}
+
+// ===== INTERACTIVE CURSOR SPOTLIGHT ON GLASS CARDS =====
+document.querySelectorAll('.glass-spotlight').forEach(card => {
+    card.addEventListener('mousemove', (e) => {
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+        card.style.setProperty('--my', `${e.clientY - rect.top}px`);
+    });
+});
+
 // ===== MOBILE HAMBURGER MENU =====
 const mobileMenuBtn = document.getElementById('mobileMenuBtn');
 const navLinks = document.getElementById('navLinks');
