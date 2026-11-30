@@ -1,6 +1,6 @@
-/* ===== PROJECTS PAGE (BENTO EDITORIAL) ===== */
+/* ===== PROJECTS PAGE (EDITORIAL ARCHIVE) ===== */
 .projects-page {
-    padding: 20px 5% 80px;
+    padding: 10px 5% 80px;
     max-width: 1280px;
     margin: 0 auto;
     width: 100%;
@@ -9,73 +9,58 @@
 .projects-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
-    gap: 30px;
+    gap: 28px;
 }
 
 .project-item {
     background: var(--bg-card);
-    border: 1px solid var(--border-subtle);
-    border-radius: 24px;
-    padding: 32px;
+    border: 2px solid var(--charcoal);
+    border-top: 6px solid var(--barber-red);
+    border-radius: 6px;
+    padding: 30px;
     display: flex;
     flex-direction: column;
-    box-shadow: var(--card-shadow);
-    backdrop-filter: blur(16px);
+    box-shadow: var(--shadow-hard);
     position: relative;
-    overflow: hidden;
-}
-
-.project-item::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 3px;
-    background: var(--accent-gradient);
-    opacity: 0;
 }
 
 .project-item:hover {
-    border-color: var(--border-hover);
-    box-shadow: var(--card-shadow-hover);
+    box-shadow: var(--shadow-hard-red);
     background: var(--bg-card-hover);
-}
-
-.project-item:hover::before {
-    opacity: 1;
 }
 
 .project-top-meta {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    margin-bottom: 12px;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 1.5px solid var(--border-subtle);
 }
 
 .project-index {
     font-family: var(--font-mono);
-    font-size: 0.82rem;
-    font-weight: 600;
-    color: var(--accent-amber);
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--barber-red);
     letter-spacing: 0.5px;
 }
 
 .project-category {
     font-family: var(--font-mono);
-    font-size: 0.74rem;
-    font-weight: 600;
+    font-size: 0.72rem;
+    font-weight: 700;
     text-transform: uppercase;
-    color: var(--badge-text);
-    background: var(--badge-bg);
-    border: 1px solid var(--badge-border);
+    color: var(--bone);
+    background: var(--charcoal);
+    border: 1.5px solid var(--charcoal);
     padding: 3px 10px;
-    border-radius: 9999px;
+    border-radius: 3px;
 }
 
 .project-item h3 {
     font-size: 1.35rem;
-    color: var(--text-primary);
+    color: var(--charcoal);
     margin-bottom: 12px;
     line-height: 1.3;
 }
@@ -84,8 +69,7 @@
     font-size: 0.95rem;
     color: var(--text-secondary);
     line-height: 1.68;
-    margin-bottom: 22px;
-    flex-grow: 1;
+    margin-bottom: 18px;
 }
 
 .project-features {
@@ -95,6 +79,7 @@
     color: var(--text-secondary);
     font-size: 0.9rem;
     line-height: 1.6;
+    flex-grow: 1;
 }
 
 .project-features li {
@@ -105,22 +90,22 @@
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
-    margin-bottom: 24px;
+    margin-bottom: 22px;
 }
 
 .tech-tag {
     font-family: var(--font-mono);
-    background: var(--bg-surface);
-    color: var(--badge-text);
-    border: 1px solid var(--badge-border);
-    padding: 4px 12px;
-    border-radius: 8px;
-    font-size: 0.78rem;
-    font-weight: 500;
+    background: var(--bone);
+    color: var(--charcoal);
+    border: 1.5px solid var(--charcoal);
+    padding: 4px 10px;
+    border-radius: 3px;
+    font-size: 0.76rem;
+    font-weight: 600;
 }
 
 .project-item:hover .tech-tag {
-    background: var(--badge-bg);
+    background: var(--bg-surface-deep);
 }
 
 .project-actions {
@@ -128,7 +113,7 @@
     align-items: center;
     gap: 12px;
     padding-top: 18px;
-    border-top: 1px solid var(--border-subtle);
+    border-top: 1.5px solid var(--border-subtle);
     flex-wrap: wrap;
 }
 
@@ -136,14 +121,16 @@
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    font-family: var(--font-heading);
-    font-size: 0.86rem;
-    font-weight: 600;
-    padding: 8px 16px;
-    border-radius: 9999px;
-    background: var(--bg-surface);
-    border: 1px solid var(--border-subtle);
-    color: var(--text-primary);
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 8px 15px;
+    border-radius: 4px;
+    background: var(--bone);
+    border: 1.5px solid var(--charcoal);
+    color: var(--charcoal);
+    box-shadow: 2px 2px 0 var(--charcoal);
 }
 
 .project-actions .btn-action svg {
@@ -152,10 +139,8 @@
 }
 
 .project-actions .btn-action:hover {
-    background: var(--accent-gradient);
-    color: #ffffff;
-    border-color: transparent;
-    box-shadow: 0 6px 16px var(--accent-glow);
+    background: var(--barber-red);
+    color: var(--bone);
 }
 
 @media (max-width: 640px) {

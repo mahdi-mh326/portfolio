@@ -1,44 +1,27 @@
-/* ===== RESEARCH PAGE (LABORATORY ARCHITECTURE) ===== */
+/* ===== RESEARCH PAGE (LABORATORY ARCHIVE) ===== */
 .research-page {
-    padding: 20px 5% 80px;
-    max-width: 1080px;
+    padding: 10px 5% 80px;
+    max-width: 1280px;
     margin: 0 auto;
     width: 100%;
     display: flex;
     flex-direction: column;
-    gap: 32px;
+    gap: 30px;
 }
 
 .research-item {
     background: var(--bg-card);
-    border: 1px solid var(--border-subtle);
-    border-radius: 26px;
-    padding: 36px;
-    box-shadow: var(--card-shadow);
-    backdrop-filter: blur(16px);
+    border: 2px solid var(--charcoal);
+    border-left: 6px solid var(--barber-red);
+    border-radius: 6px;
+    padding: 34px;
+    box-shadow: var(--shadow-hard);
     position: relative;
-    overflow: hidden;
-}
-
-.research-item::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 3px;
-    background: var(--accent-gradient);
-    opacity: 0;
 }
 
 .research-item:hover {
-    border-color: var(--border-hover);
-    box-shadow: var(--card-shadow-hover);
+    box-shadow: var(--shadow-hard-red);
     background: var(--bg-card-hover);
-}
-
-.research-item:hover::before {
-    opacity: 1;
 }
 
 .research-meta-bar {
@@ -46,6 +29,8 @@
     align-items: center;
     justify-content: space-between;
     margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1.5px solid var(--border-subtle);
     flex-wrap: wrap;
     gap: 10px;
 }
@@ -53,19 +38,21 @@
 .research-tag-id {
     font-family: var(--font-mono);
     font-size: 0.8rem;
-    color: var(--accent-amber);
-    font-weight: 600;
+    color: var(--barber-red);
+    font-weight: 700;
 }
 
 .research-item .status-badge {
     margin-bottom: 0;
     font-family: var(--font-mono);
-    font-size: 0.76rem;
-    color: var(--accent-emerald);
-    background: var(--badge-bg);
-    border: 1px solid var(--badge-border);
+    font-size: 0.74rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--bone);
+    background: var(--charcoal);
+    border: 1.5px solid var(--charcoal);
     padding: 4px 12px;
-    border-radius: 9999px;
+    border-radius: 3px;
     display: inline-flex;
     align-items: center;
     gap: 6px;
@@ -73,7 +60,7 @@
 
 .research-item h3 {
     font-size: 1.45rem;
-    color: var(--text-primary);
+    color: var(--charcoal);
     margin-bottom: 16px;
     line-height: 1.35;
 }
@@ -97,15 +84,15 @@
 
 .tech-tag {
     font-family: var(--font-mono);
-    background: var(--bg-surface);
-    color: var(--badge-text);
-    border: 1px solid var(--badge-border);
-    padding: 5px 14px;
-    border-radius: 8px;
-    font-size: 0.8rem;
-    font-weight: 500;
+    background: var(--bone);
+    color: var(--charcoal);
+    border: 1.5px solid var(--charcoal);
+    padding: 5px 12px;
+    border-radius: 3px;
+    font-size: 0.78rem;
+    font-weight: 600;
 }
 
 .research-item:hover .tech-tag {
-    background: var(--badge-bg);
+    background: var(--bg-surface-deep);
 }

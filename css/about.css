@@ -1,6 +1,6 @@
-/* ===== ABOUT PAGE BENTO DOSSIER ===== */
+/* ===== ABOUT PAGE EDITORIAL DOSSIER ===== */
 .about-page {
-    padding: 30px 5% 80px;
+    padding: 40px 5% 80px;
     max-width: 1280px;
     margin: 0 auto;
     width: 100%;
@@ -13,31 +13,26 @@
     align-items: start;
 }
 
-/* ===== LEFT SIDEBAR DOSSIER ===== */
+/* ===== LEFT SIDEBAR CHARCOAL DOSSIER ===== */
 .about-sidebar {
     position: sticky;
-    top: 95px;
+    top: 96px;
 }
 
 .profile-card {
-    background: var(--bg-card);
-    border: 1px solid var(--border-subtle);
-    border-radius: 28px;
-    padding: 34px 26px;
+    background: var(--charcoal);
+    color: var(--bone);
+    border: 2px solid var(--charcoal);
+    border-radius: 6px;
+    padding: 32px 24px;
     text-align: center;
-    box-shadow: var(--card-shadow);
-    backdrop-filter: blur(18px);
-}
-
-.profile-card:hover {
-    border-color: var(--border-hover);
-    box-shadow: var(--card-shadow-hover);
+    box-shadow: var(--shadow-hard-red);
 }
 
 .profile-image {
     position: relative;
-    width: 150px;
-    height: 150px;
+    width: 144px;
+    height: 144px;
     margin: 0 auto 20px;
 }
 
@@ -45,23 +40,22 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-    border-radius: 50%;
-    border: 3px solid var(--accent-emerald);
-    box-shadow: 0 0 24px var(--accent-glow);
+    border-radius: 6px;
+    border: 3px solid var(--barber-red);
 }
 
 .profile-card h2 {
-    font-size: 1.45rem;
-    color: var(--text-primary);
+    font-size: 1.4rem;
+    color: var(--bone);
     margin-bottom: 4px;
 }
 
 .profile-title {
     font-family: var(--font-mono);
-    color: var(--badge-text);
-    font-size: 0.84rem;
-    font-weight: 500;
-    margin-bottom: 22px;
+    color: #e05a52;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 20px;
 }
 
 /* Metrics */
@@ -69,27 +63,25 @@
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 10px;
-    margin-bottom: 24px;
+    margin-bottom: 22px;
     padding: 16px 0;
-    border-top: 1px solid var(--border-subtle);
-    border-bottom: 1px solid var(--border-subtle);
+    border-top: 1px solid rgba(237, 230, 216, 0.2);
+    border-bottom: 1px solid rgba(237, 230, 216, 0.2);
 }
 
 .profile-stats .stat h4 {
     font-family: var(--font-heading);
     font-size: 1.4rem;
-    font-weight: 800;
-    background: var(--accent-gradient);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+    font-weight: 700;
+    color: var(--bone);
     line-height: 1.15;
 }
 
 .profile-stats .stat p {
     font-family: var(--font-mono);
-    font-size: 0.72rem;
-    color: var(--text-muted);
-    font-weight: 500;
+    font-size: 0.7rem;
+    color: #e05a52;
+    font-weight: 600;
     text-transform: uppercase;
 }
 
@@ -97,31 +89,31 @@
 .profile-info {
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 10px;
     text-align: left;
-    margin-bottom: 24px;
+    margin-bottom: 22px;
 }
 
 .info-row {
     display: flex;
     align-items: center;
-    gap: 14px;
-    padding: 10px 14px;
-    border-radius: 14px;
-    background: var(--bg-surface);
-    border: 1px solid var(--border-subtle);
+    gap: 12px;
+    padding: 10px 12px;
+    border-radius: 4px;
+    background: #262626;
+    border: 1px solid rgba(237, 230, 216, 0.16);
 }
 
 .info-row:hover {
-    border-color: var(--border-hover);
+    border-color: var(--barber-red);
 }
 
 .info-row .icon {
-    font-size: 1.15rem;
-    width: 36px;
-    height: 36px;
-    border-radius: 10px;
-    background: var(--badge-bg);
+    font-size: 1.1rem;
+    width: 34px;
+    height: 34px;
+    border-radius: 4px;
+    background: var(--barber-red);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -131,16 +123,16 @@
 .info-row label {
     display: block;
     font-family: var(--font-mono);
-    font-size: 0.7rem;
-    color: var(--text-muted);
+    font-size: 0.68rem;
+    color: rgba(237, 230, 216, 0.65);
     text-transform: uppercase;
     letter-spacing: 0.5px;
 }
 
 .info-row p {
-    font-size: 0.88rem;
+    font-size: 0.86rem;
     font-weight: 600;
-    color: var(--text-primary);
+    color: var(--bone);
     word-break: break-word;
 }
 
@@ -151,18 +143,19 @@
     gap: 8px;
     width: 100%;
     padding: 12px;
-    background: var(--accent-gradient);
-    color: #ffffff !important;
+    background: var(--barber-red);
+    color: var(--bone) !important;
+    border: 2px solid var(--bone);
     font-family: var(--font-heading);
     font-weight: 700;
-    border-radius: 9999px;
-    box-shadow: 0 6px 18px var(--accent-glow);
-    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-radius: 4px;
+    margin-bottom: 18px;
 }
 
 .btn-download:hover {
-    background: var(--accent-gradient-hover);
-    box-shadow: 0 10px 24px var(--accent-glow);
+    background: var(--barber-red-dark);
 }
 
 /* Social buttons */
@@ -175,13 +168,13 @@
 .social-btn {
     width: 40px;
     height: 40px;
-    border-radius: 10px;
-    background: var(--bg-surface);
-    border: 1px solid var(--border-subtle);
+    border-radius: 4px;
+    background: #262626;
+    border: 1.5px solid rgba(237, 230, 216, 0.28);
     display: flex;
     align-items: center;
     justify-content: center;
-    color: var(--text-muted);
+    color: var(--bone);
 }
 
 .social-btn svg {
@@ -190,16 +183,16 @@
 }
 
 .social-btn:hover {
-    color: #ffffff;
-    background: var(--accent-emerald);
-    border-color: var(--accent-emerald);
+    color: var(--bone);
+    background: var(--barber-red);
+    border-color: var(--bone);
 }
 
 /* ===== RIGHT CONTENT ===== */
 .about-content {
     display: flex;
     flex-direction: column;
-    gap: 32px;
+    gap: 34px;
 }
 
 .content-section {
@@ -209,30 +202,32 @@
 
 .section-label {
     font-family: var(--font-mono);
-    font-size: 0.78rem;
-    color: var(--accent-amber);
-    font-weight: 600;
-    margin-bottom: 8px;
-    letter-spacing: 0.8px;
+    font-size: 0.76rem;
+    color: var(--barber-red);
+    font-weight: 700;
+    margin-bottom: 6px;
+    letter-spacing: 1px;
 }
 
 .section-title {
-    font-size: 1.6rem;
-    color: var(--text-primary);
-    margin-bottom: 18px;
+    font-size: 1.58rem;
+    color: var(--charcoal);
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--charcoal);
 }
 
 .section-card {
     background: var(--bg-card);
-    border: 1px solid var(--border-subtle);
-    border-radius: 24px;
-    padding: 30px;
-    box-shadow: var(--card-shadow);
-    backdrop-filter: blur(14px);
+    border: 2px solid var(--charcoal);
+    border-left: 6px solid var(--barber-red);
+    border-radius: 6px;
+    padding: 28px;
+    box-shadow: var(--shadow-hard);
 }
 
 .section-card p {
-    font-size: 1.02rem;
+    font-size: 1.01rem;
     color: var(--text-secondary);
     line-height: 1.75;
     margin-bottom: 14px;
@@ -243,7 +238,7 @@
 }
 
 .section-card strong {
-    color: var(--text-primary);
+    color: var(--charcoal);
 }
 
 /* Experience & Education List */
@@ -257,16 +252,16 @@
 .experience-item,
 .education-item {
     background: var(--bg-card);
-    border: 1px solid var(--border-subtle);
-    border-radius: 20px;
+    border: 2px solid var(--charcoal);
+    border-radius: 6px;
     padding: 24px;
-    backdrop-filter: blur(14px);
+    box-shadow: var(--shadow-hard-sm);
 }
 
 .experience-item:hover,
 .education-item:hover {
-    border-color: var(--border-hover);
-    box-shadow: var(--card-shadow-hover);
+    border-color: var(--barber-red);
+    background: var(--bg-card-hover);
 }
 
 .exp-header,
@@ -282,27 +277,27 @@
 .experience-item h3,
 .education-item h3 {
     font-size: 1.15rem;
-    color: var(--text-primary);
+    color: var(--charcoal);
     margin-bottom: 4px;
 }
 
 .experience-item h4,
 .education-item h4 {
     font-size: 0.92rem;
-    color: var(--accent-emerald);
-    font-weight: 500;
+    color: var(--barber-red);
+    font-weight: 600;
 }
 
 .exp-period,
 .edu-year {
     font-family: var(--font-mono);
-    font-size: 0.78rem;
-    font-weight: 600;
-    color: var(--badge-text);
-    background: var(--badge-bg);
-    border: 1px solid var(--badge-border);
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--bone);
+    background: var(--charcoal);
+    border: 1.5px solid var(--charcoal);
     padding: 4px 12px;
-    border-radius: 9999px;
+    border-radius: 3px;
     white-space: nowrap;
 }
 
@@ -321,14 +316,14 @@
 
 .edu-meta {
     font-family: var(--font-mono);
-    font-size: 0.85rem;
+    font-size: 0.84rem;
     color: var(--text-muted);
     margin-top: 6px;
 }
 
 .edu-grade {
-    color: var(--accent-amber);
-    font-weight: 600;
+    color: var(--barber-red);
+    font-weight: 700;
 }
 
 /* Technical Arsenal */
@@ -340,20 +335,20 @@
 
 .skill-group {
     background: var(--bg-card);
-    border: 1px solid var(--border-subtle);
-    border-radius: 20px;
-    padding: 24px;
-    backdrop-filter: blur(14px);
+    border: 2px solid var(--charcoal);
+    border-radius: 6px;
+    padding: 22px;
+    box-shadow: var(--shadow-hard-sm);
 }
 
 .skill-group:hover {
-    border-color: var(--border-hover);
-    box-shadow: var(--card-shadow-hover);
+    border-color: var(--barber-red);
+    background: var(--bg-card-hover);
 }
 
 .skill-group h3 {
     font-size: 1.05rem;
-    margin-bottom: 16px;
+    margin-bottom: 14px;
     display: flex;
     align-items: center;
     gap: 8px;
@@ -367,50 +362,50 @@
 
 .skill-pills span {
     font-family: var(--font-mono);
-    background: var(--bg-surface);
-    color: var(--text-primary);
-    border: 1px solid var(--border-subtle);
-    padding: 6px 14px;
-    border-radius: 10px;
-    font-size: 0.82rem;
-    font-weight: 500;
+    background: var(--bone);
+    color: var(--charcoal);
+    border: 1.5px solid var(--charcoal);
+    padding: 5px 12px;
+    border-radius: 3px;
+    font-size: 0.8rem;
+    font-weight: 600;
 }
 
 .skill-pills span:hover {
-    border-color: var(--accent-emerald);
-    background: var(--badge-bg);
-    color: var(--badge-text);
+    border-color: var(--charcoal);
+    background: var(--barber-red);
+    color: var(--bone);
 }
 
 /* References & Extracurricular */
 .references-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
     gap: 20px;
 }
 
 .reference-card {
     background: var(--bg-card);
-    border: 1px solid var(--border-subtle);
-    border-radius: 20px;
+    border: 2px solid var(--charcoal);
+    border-top: 5px solid var(--barber-red);
+    border-radius: 6px;
     padding: 24px;
-    backdrop-filter: blur(14px);
+    box-shadow: var(--shadow-hard-sm);
 }
 
 .reference-card:hover {
-    border-color: var(--border-hover);
-    box-shadow: var(--card-shadow-hover);
+    background: var(--bg-card-hover);
 }
 
 .reference-card h3 {
     font-size: 1.15rem;
-    color: var(--text-primary);
+    color: var(--charcoal);
     margin-bottom: 4px;
 }
 
 .reference-card h4 {
-    font-size: 0.9rem;
-    color: var(--accent-emerald);
+    font-size: 0.88rem;
+    color: var(--barber-red);
     margin-bottom: 12px;
 }
 
@@ -423,11 +418,13 @@
 }
 
 .ref-info a {
-    color: var(--text-muted);
+    color: var(--charcoal);
+    text-decoration: underline;
+    text-decoration-color: var(--barber-red);
 }
 
 .ref-info a:hover {
-    color: var(--accent-emerald);
+    color: var(--barber-red);
 }
 
 /* Activities / Extracurricular */
@@ -439,9 +436,14 @@
 
 .activity-item {
     background: var(--bg-card);
-    border: 1px solid var(--border-subtle);
-    border-radius: 18px;
+    border: 2px solid var(--charcoal);
+    border-radius: 6px;
     padding: 20px;
+    box-shadow: var(--shadow-hard-sm);
+}
+
+.activity-item:hover {
+    border-color: var(--barber-red);
 }
 
 .activity-header {
@@ -455,7 +457,7 @@
 
 .activity-item h3 {
     font-size: 1.05rem;
-    color: var(--text-primary);
+    color: var(--charcoal);
 }
 
 .activity-item p {
