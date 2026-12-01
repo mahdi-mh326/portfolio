@@ -12,11 +12,11 @@
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- CSS -->
-    <link rel="stylesheet" href="css/style.css?v=20261130b">
+    <link rel="stylesheet" href="css/style.css?v=20261201">
 </head>
 <body>
 
-<!-- ===== FLOATING GLASS NAVBAR ===== -->
+<!-- ===== STICKY GLASS NAVBAR ===== -->
 <header id="siteHeader">
     <nav class="navbar">
         <div class="logo" id="logoBtn" title="Click to view full photo">
@@ -83,7 +83,7 @@
             </div>
             <div class="metric-chip">
                 <strong>08+</strong>
-                <span>Certifications</span>
+                <span>Certificates</span>
             </div>
             <div class="metric-chip">
                 <strong>3.31</strong>
@@ -97,23 +97,44 @@
     </div>
 
     <div class="hero-image">
-        <div class="bento-profile-card">
-            <div class="bento-avatar-wrap">
-                <img src="images/profile.jpg" alt="Md. Mahdi Hasan">
-                <span class="avatar-location-pill">
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                    Dhaka, BD
-                </span>
-                <div class="live-badge">
-                    <span class="pulse-dot"></span> Available for Hire
+        <div class="exec-profile-card">
+            <div class="exec-card-header">
+                <div class="exec-avatar-ring">
+                    <img src="images/profile.jpg" alt="Md. Mahdi Hasan">
+                </div>
+                <div class="exec-identity">
+                    <h4>Md. Mahdi Hasan</h4>
+                    <div class="exec-role">Full-Stack &amp; Computer Vision</div>
+                    <span class="exec-status-pill">
+                        <span class="pulse-dot"></span> Available for Hire
+                    </span>
                 </div>
             </div>
 
-            <div class="profile-card-meta">
-                <div>
-                    <h4>Md. Mahdi Hasan</h4>
-                    <p>Full-Stack &amp; Computer Vision Dev</p>
+            <div class="exec-facts">
+                <div class="exec-fact-row">
+                    <span class="exec-fact-label">Education</span>
+                    <span class="exec-fact-value">B.Sc. in CSE, IUBAT</span>
                 </div>
+                <div class="exec-fact-row">
+                    <span class="exec-fact-label">Recent Role</span>
+                    <span class="exec-fact-value">SWE Intern @ Zentura Agency</span>
+                </div>
+                <div class="exec-fact-row">
+                    <span class="exec-fact-label">Location</span>
+                    <span class="exec-fact-value">Uttara, Dhaka, Bangladesh</span>
+                </div>
+            </div>
+
+            <div class="hero-stack-row">
+                <span class="hero-stack-pill">React</span>
+                <span class="hero-stack-pill">Node.js</span>
+                <span class="hero-stack-pill">Python</span>
+                <span class="hero-stack-pill">MongoDB</span>
+                <span class="hero-stack-pill">OpenCV</span>
+            </div>
+
+            <div class="exec-card-footer">
                 <div class="hero-card-socials">
                     <a href="https://github.com/mahdi-mh326" target="_blank" rel="noopener noreferrer" class="hero-social-btn" title="GitHub">
                         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
@@ -125,14 +146,7 @@
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
                     </a>
                 </div>
-            </div>
-
-            <div class="hero-stack-row">
-                <span class="hero-stack-pill cyan">React.js</span>
-                <span class="hero-stack-pill emerald">Node.js</span>
-                <span class="hero-stack-pill violet">Python</span>
-                <span class="hero-stack-pill amber">MongoDB</span>
-                <span class="hero-stack-pill">OpenCV</span>
+                <a href="about.html" class="btn btn-sm secondary">Full Dossier &rarr;</a>
             </div>
         </div>
     </div>
@@ -191,7 +205,7 @@
         <!-- Tile 3: Core Programming & DSA -->
         <div class="bento-tile col-4 glass-spotlight">
             <div class="bento-header">
-                <div class="bento-icon violet">
+                <div class="bento-icon">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
                 </div>
                 <span class="bento-index">03 // FOUNDATIONS</span>
@@ -212,7 +226,7 @@
         <!-- Tile 4: Tools & Platforms -->
         <div class="bento-tile col-8 glass-spotlight">
             <div class="bento-header">
-                <div class="bento-icon amber">
+                <div class="bento-icon">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
                 </div>
                 <span class="bento-index">04 // TOOLCHAIN &amp; AI</span>
@@ -243,70 +257,64 @@
     <div class="editorial-grid">
         <!-- Project 1 -->
         <div class="editorial-card glass-spotlight">
-            <div class="card-visual theme-cyan">
-                <div class="card-visual-icon">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-                </div>
-                <span class="card-visual-badge">MERN Stack</span>
+            <div class="card-meta-row">
+                <span class="card-number">// 01</span>
+                <span class="card-cat-pill">MERN Stack</span>
             </div>
-            <span class="card-number">// 01 &bull; LEARNING PORTAL</span>
             <h3>EduFlow – Smart Learning Management System</h3>
             <p>
-                A comprehensive educational web portal built on the MERN stack with role-based access for students, teachers, and admins, featuring interactive course management and real-time live chat.
+                Comprehensive educational web portal built on the MERN stack with role-based access for students, teachers, and admins, featuring course management and real-time live chat.
             </p>
+            <div class="tag-cloud">
+                <span class="bento-tag">React</span>
+                <span class="bento-tag">Node.js</span>
+                <span class="bento-tag">MongoDB</span>
+                <span class="bento-tag">Socket.io</span>
+            </div>
             <div class="card-footer">
-                <div class="tag-cloud">
-                    <span class="bento-tag">React</span>
-                    <span class="bento-tag">Node.js</span>
-                    <span class="bento-tag">MongoDB</span>
-                    <span class="bento-tag">Socket.io</span>
-                </div>
+                <span class="card-year">Sept 2026</span>
                 <a href="projects.html" class="btn btn-sm secondary">Details &rarr;</a>
             </div>
         </div>
 
         <!-- Project 2 -->
         <div class="editorial-card glass-spotlight">
-            <div class="card-visual theme-amber">
-                <div class="card-visual-icon">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
-                </div>
-                <span class="card-visual-badge">Responsive UI</span>
+            <div class="card-meta-row">
+                <span class="card-number">// 02</span>
+                <span class="card-cat-pill">Frontend UI</span>
             </div>
-            <span class="card-number">// 02 &bull; STUDIO WEBSITE</span>
             <h3>Design Meherva – Interior Design Website</h3>
             <p>
-                A modern, responsive multi-page interior design website featuring interactive project portfolios, smooth navigation, and a dynamic client consultation booking form.
+                Responsive multi-page interior design website featuring interactive project portfolios, smooth navigation, and a dynamic client consultation booking form.
             </p>
+            <div class="tag-cloud">
+                <span class="bento-tag">HTML5</span>
+                <span class="bento-tag">Tailwind CSS</span>
+                <span class="bento-tag">JavaScript</span>
+            </div>
             <div class="card-footer">
-                <div class="tag-cloud">
-                    <span class="bento-tag">HTML5</span>
-                    <span class="bento-tag">Tailwind CSS</span>
-                    <span class="bento-tag">JavaScript</span>
-                </div>
+                <span class="card-year">June 2026</span>
                 <a href="projects.html" class="btn btn-sm secondary">Details &rarr;</a>
             </div>
         </div>
 
         <!-- Project 3 -->
         <div class="editorial-card glass-spotlight">
-            <div class="card-visual theme-emerald">
-                <div class="card-visual-icon">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
-                </div>
-                <span class="card-visual-badge">Computer Vision</span>
+            <div class="card-meta-row">
+                <span class="card-number">// 03</span>
+                <span class="card-cat-pill">Computer Vision</span>
             </div>
-            <span class="card-number">// 03 &bull; REAL-TIME AI</span>
             <h3>Driver’s Drowsiness Detector</h3>
             <p>
                 Award-winning computer vision system (IUBAT IGNITRON 25.1) computing real-time Eye Aspect Ratio (EAR) via facial landmarks to trigger instant auditory fatigue warnings.
             </p>
+            <div class="tag-cloud">
+                <span class="bento-tag">Python</span>
+                <span class="bento-tag">OpenCV</span>
+                <span class="bento-tag">dlib</span>
+            </div>
             <div class="card-footer">
-                <div class="tag-cloud">
-                    <span class="bento-tag">Python</span>
-                    <span class="bento-tag">OpenCV</span>
-                    <span class="bento-tag">dlib</span>
-                </div>
+                <span class="card-year">2025</span>
                 <a href="projects.html" class="btn btn-sm secondary">Details &rarr;</a>
             </div>
         </div>
@@ -327,32 +335,67 @@
     <div class="cert-showcase">
         <div class="cert-slider">
             <div class="cert-slide active">
-                <img src="images/certifications/1.png" alt="Basics of Python – UniAthena">
-                <h4>Basics of Python – UniAthena (Cambridge International Qualifications, UK)</h4>
+                <div class="cert-slide-frame">
+                    <img src="images/certifications/1.png" alt="Basics of Python – UniAthena">
+                </div>
+                <div class="cert-slide-caption">
+                    <h4>Basics of Python – UniAthena (Cambridge International Qualifications, UK)</h4>
+                    <span class="cert-counter">01 / 07</span>
+                </div>
             </div>
             <div class="cert-slide">
-                <img src="images/certifications/2.png" alt="Basics of Artificial Intelligence – UniAthena">
-                <h4>Basics of Artificial Intelligence – UniAthena</h4>
+                <div class="cert-slide-frame">
+                    <img src="images/certifications/2.png" alt="Basics of Artificial Intelligence – UniAthena">
+                </div>
+                <div class="cert-slide-caption">
+                    <h4>Basics of Artificial Intelligence – UniAthena</h4>
+                    <span class="cert-counter">02 / 07</span>
+                </div>
             </div>
             <div class="cert-slide">
-                <img src="images/certifications/3.png" alt="Basics of Data Science – UniAthena">
-                <h4>Basics of Data Science – UniAthena</h4>
+                <div class="cert-slide-frame">
+                    <img src="images/certifications/3.png" alt="Basics of Data Science – UniAthena">
+                </div>
+                <div class="cert-slide-caption">
+                    <h4>Basics of Data Science – UniAthena</h4>
+                    <span class="cert-counter">03 / 07</span>
+                </div>
             </div>
             <div class="cert-slide">
-                <img src="images/certifications/4.png" alt="Cyber Hygiene Training – The Asia Foundation">
-                <h4>Cyber Hygiene Training – The Asia Foundation &amp; Sajida Foundation</h4>
+                <div class="cert-slide-frame">
+                    <img src="images/certifications/4.png" alt="Cyber Hygiene Training – The Asia Foundation">
+                </div>
+                <div class="cert-slide-caption">
+                    <h4>Cyber Hygiene Training – The Asia Foundation &amp; Sajida Foundation</h4>
+                    <span class="cert-counter">04 / 07</span>
+                </div>
             </div>
             <div class="cert-slide">
-                <img src="images/certifications/5.jpg" alt="Introduction to 2D Animation - Grameenphone Academy">
-                <h4>Introduction to 2D Animation – Grameenphone Academy</h4>
+                <div class="cert-slide-frame">
+                    <img src="images/certifications/5.jpg" alt="Introduction to 2D Animation - Grameenphone Academy">
+                </div>
+                <div class="cert-slide-caption">
+                    <h4>Introduction to 2D Animation – Grameenphone Academy</h4>
+                    <span class="cert-counter">05 / 07</span>
+                </div>
             </div>
             <div class="cert-slide">
-                <img src="images/certifications/6.jpg" alt="Driver’s Drowsiness Detector - IUBAT IGNITRON 25.1">
-                <h4>Driver’s Drowsiness Detector – IUBAT IGNITRON 25.1</h4>
+                <div class="cert-slide-frame">
+                    <img src="images/certifications/6.jpg" alt="Driver’s Drowsiness Detector - IUBAT IGNITRON 25.1">
+                </div>
+                <div class="cert-slide-caption">
+                    <h4>Driver’s Drowsiness Detector – IUBAT IGNITRON 25.1</h4>
+                    <span class="cert-counter">06 / 07</span>
+                </div>
             </div>
             <div class="cert-slide">
-                <img src="images/certifications/7.png" alt="Critical Infrastructure Protection - OPSWAT Academy">
-                <h4>Critical Infrastructure Protection (ICIP) – OPSWAT Academy</h4>
+                <div class="cert-slide-frame">
+                    <img src="images/certifications/7.png" alt="Critical Infrastructure Protection - OPSWAT Academy">
+                </div>
+                <div class="cert-slide-caption">
+                    <h4>Critical Infrastructure Protection (ICIP) – OPSWAT Academy</h4>
+                    <span class="cert-counter">07 / 07</span>
+                </div>
             </div>
         </div>
     </div>
@@ -368,7 +411,30 @@
 
 <!-- ===== FOOTER ===== -->
 <footer>
-    <p>&copy; 2026 Md. Mahdi Hasan &bull; Engineered with passion, precision &amp; modern code</p>
+    <div class="footer-inner">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <strong>Md. Mahdi Hasan</strong>
+                <span>B.Sc. in Computer Science &amp; Engineering &bull; Dhaka, Bangladesh</span>
+            </div>
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <a href="about.html">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="research.html">Research</a>
+                <a href="publications.html">Publications</a>
+                <a href="certifications.html">Certifications</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+        <div class="footer-bottom">
+            <span>&copy; 2026 Md. Mahdi Hasan. All rights reserved.</span>
+            <div class="footer-socials">
+                <a href="https://github.com/mahdi-mh326" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/md-mahdi-hasan" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="mailto:mahdi.mh326@gmail.com">Email</a>
+            </div>
+        </div>
+    </div>
 </footer>
 
 <!-- Full size photo overlay -->
@@ -377,8 +443,8 @@
     <img src="images/profile2.jpg" alt="Md. Mahdi Hasan Profile">
 </div>
 
-<script src="js/main.js?v=20261130b"></script>
-<script src="js/index.js?v=20261130b"></script>
+<script src="js/main.js?v=20261201"></script>
+<script src="js/index.js?v=20261201"></script>
 
 </body>
 </html>
