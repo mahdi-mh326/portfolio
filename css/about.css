@@ -26,7 +26,7 @@
     color: var(--text-primary);
     border: 1px solid rgba(56, 189, 248, 0.28);
     border-radius: var(--radius-lg);
-    padding: 32px 24px;
+    padding: 24px 22px;
     text-align: center;
     box-shadow: var(--shadow-glass), 0 0 36px rgba(56, 189, 248, 0.12);
     position: relative;
@@ -45,9 +45,9 @@
 
 .profile-image {
     position: relative;
-    width: 128px;
-    height: 128px;
-    margin: 0 auto 18px;
+    width: 108px;
+    height: 108px;
+    margin: 0 auto 14px;
     border-radius: 50%;
     padding: 3px;
     background: var(--grad-primary);
@@ -72,9 +72,9 @@
 .profile-title {
     font-family: var(--font-mono);
     color: var(--accent-cyan);
-    font-size: 0.78rem;
+    font-size: 0.76rem;
     font-weight: 600;
-    margin-bottom: 20px;
+    margin-bottom: 14px;
 }
 
 /* Metrics */
@@ -82,8 +82,8 @@
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 10px;
-    margin-bottom: 22px;
-    padding: 16px 0;
+    margin-bottom: 16px;
+    padding: 12px 0;
     border-top: 1px solid rgba(148, 163, 184, 0.18);
     border-bottom: 1px solid rgba(148, 163, 184, 0.18);
 }
@@ -112,17 +112,17 @@
 .profile-info {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 8px;
     text-align: left;
-    margin-bottom: 22px;
+    margin-bottom: 16px;
 }
 
 .info-row {
     display: flex;
     align-items: center;
-    gap: 12px;
-    padding: 10px 12px;
-    border-radius: 12px;
+    gap: 10px;
+    padding: 8px 11px;
+    border-radius: 10px;
     background: var(--bg-inset);
     border: 1px solid rgba(148, 163, 184, 0.16);
     transition: var(--transition);
