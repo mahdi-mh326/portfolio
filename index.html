@@ -12,7 +12,7 @@
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- CSS -->
-    <link rel="stylesheet" href="css/style.css?v=20261201c">
+    <link rel="stylesheet" href="css/style.css?v=20261201d">
 </head>
 <body>
 
@@ -326,6 +326,50 @@
     </div>
 </section>
 
+<!-- ===== MOMENTS & MEMORIES SPOTLIGHT ===== -->
+<section class="memories-section">
+    <div class="section-header">
+        <span class="section-tag">Gallery</span>
+        <h2>Moments &amp; Highlights</h2>
+    </div>
+
+    <div class="memories-spotlight">
+        <div class="memory-stage" id="memoryStage" title="Click to view full photo">
+            <span class="memory-stage-badge" id="memoryBadge">Academic Milestone</span>
+            <span class="memory-stage-zoom" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+            </span>
+        </div>
+
+        <div class="memory-panel">
+            <div>
+                <div class="memory-panel-top">
+                    <span class="memory-counter" id="memoryCounter">01 / 12</span>
+                    <span class="memory-status-pill">
+                        <span class="pulse-dot"></span>
+                        <span id="memoryStatusText">Auto Slideshow</span>
+                    </span>
+                </div>
+
+                <div class="memory-copy" style="margin-top: 16px;">
+                    <h3 id="memoryTitle">B.Sc. Thesis Defense — Explainable AI</h3>
+                    <p id="memoryDesc">Presenting our bound undergraduate thesis on a hybrid MLP-XAI personalized medical recommendation system in front of IUBAT.</p>
+                </div>
+            </div>
+
+            <div class="memory-thumbs" id="memoryThumbs"></div>
+
+            <div class="memory-controls">
+                <div class="memory-nav-btns">
+                    <button type="button" class="slider-btn" id="prevMemoryBtn" aria-label="Previous memory">&larr;</button>
+                    <button type="button" class="slider-btn" id="nextMemoryBtn" aria-label="Next memory">&rarr;</button>
+                </div>
+                <button type="button" class="memory-play-btn" id="toggleMemoryPlayBtn">Pause</button>
+            </div>
+        </div>
+    </div>
+</section>
+
 <!-- ===== CERTIFICATIONS SECTION ===== -->
 <section class="certifications">
     <div class="section-header">
@@ -444,8 +488,8 @@
     <img src="images/DP.jpg" alt="Md. Mahdi Hasan Profile">
 </div>
 
-<script src="js/main.js?v=20261201"></script>
-<script src="js/index.js?v=20261201"></script>
+<script src="js/main.js?v=20261201d"></script>
+<script src="js/index.js?v=20261201d"></script>
 
 </body>
 </html>
